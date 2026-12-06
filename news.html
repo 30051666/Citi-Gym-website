@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Citi Gym | News</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="https://www.w3schools.com/w3css/6/w3.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Inconsolata">
+
+<style>
+  body, html {
+    font-family: "Inconsolata", sans-serif;
+  }
+
+  .news-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+  }
+
+  .flip-card {
+    background-color: transparent;
+    height: 280px;
+    perspective: 1000px;
+  }
+
+  .flip-card-inner {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    text-align: center;
+    transition: transform 0.6s;
+    transform-style: preserve-3d;
+  }
+
+  .flip-card:hover .flip-card-inner,
+  .flip-card:focus-within .flip-card-inner {
+    transform: rotateY(180deg);
+  }
+
+  .flip-card-front,
+  .flip-card-back {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 8px;
+    backface-visibility: hidden;
+    -webkit-backface-visibility: hidden;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+  }
+
+  .flip-card-front {
+    background-color: #ffffff;
+    color: #000;
+  }
+
+  .flip-card-back {
+    background-color: #000;
+    color: #fff;
+    transform: rotateY(180deg);
+    overflow-y: auto;
+  }
+
+  .flip-card h3 {
+    margin: 0 0 10px;
+  }
+
+  .flip-card p {
+    margin: 0;
+    font-size: 16px;
+  }
+
+  .news-date {
+    margin-bottom: 10px;
+    font-size: 13px;
+    color: #757575;
+  }
+
+  .flip-card-back .news-date {
+    color: #d3d3d3;
+  }
+
+  .flip-hint {
+    margin-top: 14px;
+    font-size: 13px;
+    color: #757575;
+  }
+
+  .flip-card-back .flip-hint {
+    color: #d3d3d3;
+  }
+
+  .social-links {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+  }
+
+  .social-links a {
+    display: inline-block;
+    transition: transform 0.2s ease, opacity 0.2s ease;
+  }
+
+  .social-links a:hover,
+  .social-links a:focus-visible {
+    transform: scale(1.15);
+    opacity: 0.85;
+  }
+
+  .social-icon {
+    width: 56px;
+    height: 56px;
+    border-radius: 8px;
+    object-fit: contain;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .flip-card-inner {
+      transition: none;
+    }
+
+    .social-links a {
+      transition: none;
+    }
+  }
+</style>
+  </style>
+</head>
+
+<body>
+  <div class="w3-top">
+    <nav class="w3-flex w3-padding w3-black">
+      <a href="index.html" class="w3-button w3-black" style="flex:1">HOME</a>
+      <a href="about.html" class="w3-button w3-black" style="flex:1">ABOUT</a>
+      <a href="activities.html" class="w3-button w3-black" style="flex:1">ACTIVITIES</a>
+      <a href="training.html" class="w3-button w3-black" style="flex:1">TRAINING</a>
+      <a href="news.html" class="w3-button w3-black" style="flex:1">NEWS</a>
+      <a href="contact.html" class="w3-button w3-black" style="flex:1">CONTACT</a>
+    </nav>
+  </div>
+
+  <div class="w3-sand w3-grayscale w3-large">
+    <section class="w3-container">
+      <div class="w3-content" style="max-width:1100px">
+
+        <h5 class="w3-center w3-padding-64">
+          <span class="w3-tag w3-wide">LATEST NEWS</span>
+        </h5>
+
+        <div class="news-grid">
+
+          <article class="flip-card">
+            <div class="flip-card-inner">
+              <div class="flip-card-front">
+                <p class="news-date">Gym Update</p>
+                <h3>New strength equipment installed</h3>
+                <p>We have added new squat racks, dumbbells and resistance machines to improve access during busy hours.</p>
+                <p class="flip-hint">Hover or tap to see more</p>
+              </div>
+              <div class="flip-card-back">
+                <p class="news-date">Gym Update</p>
+                <h3>New strength equipment installed</h3>
+                <p>
+                  The new equipment includes additional squat racks, a wider range of
+                  dumbbells and extra resistance machines. This should reduce waiting
+                  times during peak periods and give members more training options.
+                </p>
+                <p class="flip-hint">Hover or tap to flip back</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="flip-card">
+            <div class="flip-card-inner">
+              <div class="flip-card-front">
+                <p class="news-date">Class Timetable</p>
+                <h3>Expanded group class timetable</h3>
+                <p>More early-morning HIIT, evening yoga and weekend mobility sessions are now available.</p>
+                <p class="flip-hint">Hover or tap to see more</p>
+              </div>
+              <div class="flip-card-back">
+                <p class="news-date">Class Timetable</p>
+                <h3>Expanded group class timetable</h3>
+                <p>
+                  New sessions include early-morning HIIT, evening yoga and weekend
+                  mobility classes. The expanded timetable is designed to give members
+                  more flexibility around work, study and family commitments.
+                </p>
+                <p class="flip-hint">Hover or tap to flip back</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="flip-card">
+            <div class="flip-card-inner">
+              <div class="flip-card-front">
+                <p class="news-date">Member Spotlight</p>
+                <h3>Member spotlight</h3>
+                <p>Congratulations to our members who completed the recent 12-week strength challenge.</p>
+                <p class="flip-hint">Hover or tap to see more</p>
+              </div>
+              <div class="flip-card-back">
+                <p class="news-date">Member Spotlight</p>
+                <h3>Member spotlight</h3>
+                <p>
+                  Congratulations to everyone who completed the 12-week strength
+                  challenge. Members made progress through consistent training,
+                  improved technique and support from coaches and fellow participants.
+                </p>
+                <p class="flip-hint">Hover or tap to flip back</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="flip-card">
+            <div class="flip-card-inner">
+              <div class="flip-card-front">
+                <p class="news-date">Nutrition</p>
+                <h3>Nutrition guidance updates</h3>
+                <p>Our coaches have updated the member nutrition guide with practical meal ideas and recovery tips.</p>
+                <p class="flip-hint">Hover or tap to see more</p>
+              </div>
+              <div class="flip-card-back">
+                <p class="news-date">Nutrition</p>
+                <h3>Nutrition guidance updates</h3>
+                <p>
+                  The updated member nutrition guide includes practical meal ideas,
+                  simple portion guidance, hydration advice and recovery tips. It is
+                  intended to support training goals without making nutrition overly
+                  complicated.
+                </p>
+                <p class="flip-hint">Hover or tap to flip back</p>
+              </div>
+            </div>
+          </article>
+
+        </div>
+
+      </div>
+    </section>
+  </div>
+
+<footer class="w3-center w3-black w3-padding-48">
+  <p class="w3-large w3-margin-bottom">Follow Citi Gym</p>
+
+  <div class="social-links">
+    <a
+      href="https://www.instagram.com/yourusername"
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="Citi Gym on Instagram"
+    >
+      <img src="instagram.jpg" alt="Instagram" class="social-icon">
+    </a>
+
+    <a
+      href="https://www.facebook.com/yourpage"
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="Citi Gym on Facebook"
+    >
+      <img src="facebook.png" alt="Facebook" class="social-icon">
+    </a>
+
+    <a
+      href="https://www.tiktok.com/@yourusername"
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="Citi Gym on TikTok"
+    >
+      <img src="tiktok.png" alt="TikTok" class="social-icon">
+    </a>
+
+    <a
+      href="https://www.youtube.com/@yourchannel"
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="Citi Gym on YouTube"
+    >
+      <img src="youtube.jpg" alt="YouTube" class="social-icon">
+    </a>
+
+    <a
+      href="https://x.com/yourusername"
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="Citi Gym on X"
+    >
+      <img src="X.png" alt="X" class="social-icon">
+    </a>
+  </div>
+
+  <p class="w3-margin-top">© Citi Gym</p>
+</footer>
+</body>
+</html>

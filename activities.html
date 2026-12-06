@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Citi Gym | Activities</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="https://www.w3schools.com/w3css/6/w3.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Inconsolata">
+
+  <style>
+    body, html {
+      font-family: "Inconsolata", sans-serif;
+    }
+
+    .activities-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+    }
+
+    .flip-card {
+      background-color: transparent;
+      height: 260px;
+      perspective: 1000px;
+    }
+
+    .flip-card-inner {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      text-align: center;
+      transition: transform 0.6s;
+      transform-style: preserve-3d;
+    }
+
+    .flip-card:hover .flip-card-inner,
+    .flip-card:focus-within .flip-card-inner {
+      transform: rotateY(180deg);
+    }
+
+    .flip-card-front,
+    .flip-card-back {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      border-radius: 8px;
+      backface-visibility: hidden;
+      -webkit-backface-visibility: hidden;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+    }
+
+    .flip-card-front {
+      background-color: #ffffff;
+      color: #000;
+    }
+
+    .flip-card-back {
+      background-color: #000;
+      color: #fff;
+      transform: rotateY(180deg);
+      overflow-y: auto;
+    }
+
+    .flip-card h3 {
+      margin: 0 0 10px;
+    }
+
+    .flip-card p {
+      margin: 0;
+      font-size: 16px;
+    }
+
+    .flip-hint {
+      margin-top: 14px;
+      font-size: 13px;
+      color: #757575;
+    }
+
+    .flip-card-back .flip-hint {
+      color: #d3d3d3;
+    }
+	.social-links {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.social-links a {
+  display: inline-block;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.social-links a:hover,
+.social-links a:focus-visible {
+  transform: scale(1.15);
+  opacity: 0.85;
+}
+
+.social-icon {
+  width: 56px;
+  height: 56px;
+  border-radius: 8px;
+  object-fit: contain;
+}
+
+    @media (prefers-reduced-motion: reduce) {
+      .flip-card-inner {
+        transition: none;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="w3-top">
+    <nav class="w3-flex w3-padding w3-black">
+      <a href="index.html" class="w3-button w3-black" style="flex:1">HOME</a>
+      <a href="about.html" class="w3-button w3-black" style="flex:1">ABOUT</a>
+      <a href="activities.html" class="w3-button w3-black" style="flex:1">ACTIVITIES</a>
+      <a href="training.html" class="w3-button w3-black" style="flex:1">TRAINING</a>
+      <a href="news.html" class="w3-button w3-black" style="flex:1">NEWS</a>
+      <a href="contact.html" class="w3-button w3-black" style="flex:1">CONTACT</a>
+    </nav>
+  </div>
+
+  <div class="w3-sand w3-grayscale w3-large">
+    <section class="w3-container">
+      <div class="w3-content" style="max-width:1100px">
+
+        <h5 class="w3-center w3-padding-64">
+          <span class="w3-tag w3-wide">ACTIVITIES</span>
+        </h5>
+
+        <div class="activities-grid">
+
+          <div class="flip-card">
+            <div class="flip-card-inner">
+              <div class="flip-card-front">
+                <h3>Strength Training</h3>
+                <p>Build muscle and improve overall strength using free weights and machines.</p>
+                <p class="flip-hint">Hover or tap to see more</p>
+              </div>
+              <div class="flip-card-back">
+                <h3>Strength Training</h3>
+                <p>
+                  Train with barbells, dumbbells, resistance machines and cable systems.
+                  Suitable for beginners through to experienced lifters, with programmes
+                  for muscle growth, strength and general fitness.
+                </p>
+                <p class="flip-hint">Hover or tap to flip back</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="flip-card">
+            <div class="flip-card-inner">
+              <div class="flip-card-front">
+                <h3>Cardio Fitness</h3>
+                <p>Treadmills, bikes, rowers and ellipticals for endurance and heart health.</p>
+                <p class="flip-hint">Hover or tap to see more</p>
+              </div>
+              <div class="flip-card-back">
+                <h3>Cardio Fitness</h3>
+                <p>
+                  Choose from treadmills, stationary bikes, rowing machines and ellipticals.
+                  Great for improving stamina, burning calories and supporting heart health,
+                  whether you prefer steady sessions or interval training.
+                </p>
+                <p class="flip-hint">Hover or tap to flip back</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="flip-card">
+            <div class="flip-card-inner">
+              <div class="flip-card-front">
+                <h3>Group Classes</h3>
+                <p>Yoga, Pilates, spin, HIIT, boxing and mobility classes for all levels.</p>
+                <p class="flip-hint">Hover or tap to see more</p>
+              </div>
+              <div class="flip-card-back">
+                <h3>Group Classes</h3>
+                <p>
+                  Join instructor-led sessions including yoga, Pilates, spin, HIIT, boxing
+                  and mobility. Classes are designed for different fitness levels, with
+                  options to increase or reduce the intensity.
+                </p>
+                <p class="flip-hint">Hover or tap to flip back</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="flip-card">
+            <div class="flip-card-inner">
+              <div class="flip-card-front">
+                <h3>Functional Training</h3>
+                <p>Kettlebells, battle ropes, sleds, medicine balls and bodyweight training.</p>
+                <p class="flip-hint">Hover or tap to see more</p>
+              </div>
+              <div class="flip-card-back">
+                <h3>Functional Training</h3>
+                <p>
+                  Develop movement, balance, power and coordination using kettlebells,
+                  battle ropes, sleds, medicine balls and bodyweight exercises. Ideal for
+                  practical, full-body conditioning.
+                </p>
+                <p class="flip-hint">Hover or tap to flip back</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="flip-card">
+            <div class="flip-card-inner">
+              <div class="flip-card-front">
+                <h3>Sports and Community</h3>
+                <p>Friendly challenges, team sessions and member social events throughout the year.</p>
+                <p class="flip-hint">Hover or tap to see more</p>
+              </div>
+              <div class="flip-card-back">
+                <h3>Sports and Community</h3>
+                <p>
+                  Take part in friendly challenges, team workouts and member social events.
+                  A great way to stay motivated, meet other members and make training more
+                  enjoyable.
+                </p>
+                <p class="flip-hint">Hover or tap to flip back</p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+  </div>
+
+<footer class="w3-center w3-black w3-padding-48">
+  <p class="w3-large w3-margin-bottom">Follow Citi Gym</p>
+
+  <div class="social-links">
+    <a
+      href="https://www.instagram.com/yourusername"
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="Citi Gym on Instagram"
+    >
+      <img src="instagram.jpg" alt="Instagram" class="social-icon">
+    </a>
+
+    <a
+      href="https://www.facebook.com/yourpage"
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="Citi Gym on Facebook"
+    >
+      <img src="facebook.png" alt="Facebook" class="social-icon">
+    </a>
+
+    <a
+      href="https://www.tiktok.com/@yourusername"
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="Citi Gym on TikTok"
+    >
+      <img src="tiktok.png" alt="TikTok" class="social-icon">
+    </a>
+
+    <a
+      href="https://www.youtube.com/@yourchannel"
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="Citi Gym on YouTube"
+    >
+      <img src="youtube.jpg" alt="YouTube" class="social-icon">
+    </a>
+
+    <a
+      href="https://x.com/yourusername"
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="Citi Gym on X"
+    >
+      <img src="X.png" alt="X" class="social-icon">
+    </a>
+  </div>
+
+  <p class="w3-margin-top">© Citi Gym</p>
+</footer>
+</body>
+</html>
